@@ -1,34 +1,40 @@
-# Online Co-op
+# The Walking Dead: The Telltale Definitive Series — Online Co-op
 
-Две копии оригинальной игры. Экран никто не транслирует. Вы запускаете сервер, второй игрок подключается, и его игра повторяет вашу.
+<img src="/logo.png" align="right" width="100" alt="Project logo" />
 
-1. Вы запускаете игру и сервер. Вы игрок 1.
-2. Второй игрок подключается к вашей сессии своей копией игры.
-3. Пока вы управляете, у него происходят те же сцены, диалоги и перемещение. На экране: «Игрок 1 управляет».
-4. На выборе оба видят меню и «Сейчас ход игрока 1».
-5. Вы выбираете ответ. Он применяется в обеих играх.
-6. Дальше управляет и выбирает игрок 2. Потом снова вы.
+> An experimental online co-op mod for The Walking Dead: The Telltale Definitive Series.
 
-Оба начинают один и тот же эпизод уже подключёнными. Однокнопочный переход ход не забирает.
+[![English](https://img.shields.io/badge/lang-English%20🇺🇸-white)](README.md)
+[![Русский](https://img.shields.io/badge/язык-Русский%20🇷🇺-white)](README.ru.md)
 
-## Запуск
+![Last Commit](https://img.shields.io/github/last-commit/crc137/The_Walking_Dead_Online_Co-op?style=flat&logo=git&logoColor=white&color=0080ff)
+![Top Language](https://img.shields.io/github/languages/top/crc137/The_Walking_Dead_Online_Co-op?style=flat&color=0080ff)
+![Language Count](https://img.shields.io/github/languages/count/crc137/The_Walking_Dead_Online_Co-op?style=flat&color=0080ff)
+![Version](https://img.shields.io/badge/version-27.1.0-blue)
 
-Собрать `mod/online_coop.lua` через Telltale Script Editor и поставить в Archives обеих игр мод-лаунчером.
+---
 
-В логе игры будет папка `Online Co-op bridge ...`. Её и нужно указать как `--bridge`.
+## About the project
 
-Вы:
+This project aims to bring online cooperative play to **The Walking Dead: The Telltale Definitive Series**.
 
-```
-python3 companion/companion.py host --bridge /path/to/OnlineCoop
-```
+The goal is to let two players use their own copies of the game and play together over the internet, without screen sharing.
 
-Второй игрок, у себя:
+Planned features include:
+- Host and guest multiplayer sessions.
+- Synchronized game scenes and player actions.
+- Alternating dialogue choices between players.
+- Turn-based control during gameplay.
+- Synchronized decisions between both game instances.
 
-```
-python3 companion/companion.py join --server http://ВАШ-IP:8775 --code КОД --bridge /path/to/OnlineCoop
-```
+## Project status
 
-Код печатает ваш сервер. Порт 8775.
+**Work in progress.**
 
-В самой игре это ещё не прогонялось. Сессия, сцена, позиция и очередь выбора проверяются тестами.
+The synchronization server has passed its current automated tests. However, the mod has not yet been loaded into the game, and full two-player gameplay has not been verified.
+
+---
+
+<div align="center">
+  <img width="1000" src="/screencapture.png" alt="Project preview" />
+</div>
